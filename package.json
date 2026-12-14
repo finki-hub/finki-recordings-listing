@@ -9,7 +9,7 @@
   "devDependencies": {
     "@playwright/test": "^1.66.0",
     "@types/markdown-it": "^14.2.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "eslint-config-imperium": "^5.2.0",
     "markdownlint-cli": "^0.50.1",
